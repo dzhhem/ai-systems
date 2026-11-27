@@ -1,0 +1,9 @@
+variant,context_len,n_layers,best_val_loss,best_iter,minutes,section,model,setting,accuracy,seconds,params_M
+minigpt_v1.pt,64.0,4.0,5.326,7999.0,6.8,3 mini-GPT,,,,,
+minigpt_v2.pt,128.0,4.0,5.156,7999.0,12.8,3 mini-GPT,,,,,
+minigpt_v3.pt,64.0,6.0,5.197,7999.0,8.5,3 mini-GPT,,,,,
+,,,,,,5 zero-shot,mDeBERTa-2mil7,default,0.95,2.12,279.0
+,,,,,,5 zero-shot,Horizon-small,default,0.95,2.5,141.0
+,,,,,,5 zero-shot,Horizon-small,template uk,0.95,1.76,141.0
+,,,,,,5 zero-shot,Horizon-small,labels en,0.9,1.63,141.0
+,,,,,,5 zero-shot,Horizon-small,multi_label,0.95,1.62,141.0
