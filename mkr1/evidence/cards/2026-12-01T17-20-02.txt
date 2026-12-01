@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+resilient	adjective. Здатний швидко відновлюватися після важких життєвих обставин, стресу або травми. Також: про матеріали — міцний і гнучкий, що повертається до початкової форми.<br><i>She is resilient and bounced back from every setback quickly.</i><br>стійкий, життєрадісний, пружний
+ubiquitous	adjective. Присутній, поширений або зустрічається скрізь; всюдисущий.<br><i>Smartphones have become ubiquitous in modern society.</i><br>всюдисущий, поширений
+discrepancy	noun. Невідповідність, розбіжність між двома чи більше фактами або показниками.<br><i>There is a noticeable discrepancy between the two reports.</i><br>розбіжність, невідповідність
+alleviate	verb. Пом'якшувати, зменшувати біль, проблему або труднощі.<br><i>Medication helped to alleviate his symptoms.</i><br>пом'якшувати, полегшувати
+convoluted	adjective. Надзвичайно заплутаний, складний та важкий для розуміння (про текст, систему чи пояснення).<br><i>The contract was written in convoluted legal language.</i><br>заплутаний, складнопідпорядкований
+culminate	verb. Завершуватися, закінчуватися чимось (якимсь результатом або подією).<br><i>The negotiations culminated in a peace treaty.</i><br>завершуватися, досягати кульмінації
+notorious	adjective. Відомий завдяки чомусь поганому або негативному; горезвісний.<br><i>The city is notorious for its heavy traffic.</i><br>горезвісний, з сумнівною репутацією
+iron out	phrasal verb. Вирішувати проблеми або усувати розбіжності та дрібні труднощі.<br><i>We need to iron out a few details before signing the agreement.</i><br>вирішувати, врегульовувати
+come across as	phrasal verb. Справляти певне враження на людей, здаватися якимось.<br><i>He comes across as shy, but he is actually very friendly.</i><br>справляти враження, здаватися
+fall through	phrasal verb. Провалитися, не відбутися (про плани, угоду чи домовленості).<br><i>Our holiday plans fell through at the last minute.</i><br>провалюватися, скасовуватися

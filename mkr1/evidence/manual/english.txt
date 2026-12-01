@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+cumbersome	adjective. Незручний або складний у використанні через великий розмір, вагу або неефективність.<br>cumbersome equipment / cumbersome bureaucracy<br>громіздкий, обтяжливий, неповороткий
+meticulous	adjective. Дуже обережний і такий, що приділяє велику увагу кожній деталі.<br>Many hours of meticulous preparation have gone into writing the book.<br>прискіпливий, скрупульозний, ретельний
+tentative	adjective. (Про план чи ідею) не остаточний і не узгоджений; або (про дію чи пропозицію) зроблений чи сказаний обережно й невпевнено через брак певності у своїй правоті.<br>I have tentative plans to take a trip to Seattle in July.<br>попередній, орієнтовний, нерішучий
+mitigate	verb. Робити щось менш шкідливим, неприємним або серйозним.<br>It is unclear how to mitigate the effects of tourism on the island.<br>пом’якшувати, полегшувати, зменшувати (наслідки)
+scrutinize	verb. Дуже ретельно щось досліджувати чи вивчати, щоб отримати інформацію.<br>He scrutinized the men's faces closely, trying to work out who was lying.<br>ретельно вивчати, уважно досліджувати, пильно роздивлятися
+elusive	adjective. Такий, якого важко описати, знайти, досягти або запам’ятати.<br>The answers to these questions remain as elusive as ever.<br>невловимий, важкодосяжний, ухильний
+compelling	adjective. (Про причину, аргумент тощо) такий, що змушує повірити в нього або прийняти його, оскільки він є надзвичайно доказовий.<br>It's a fairly compelling argument for going.<br>переконливий, вагомий, неспростовний
+deem	verb. Вважати, розцінювати або оцінювати щось певним чином.<br>The area has now been deemed safe.<br>вважати, розцінювати, визнавати
+bear someone/something out	phrasal verb. Підтверджувати істинність чогось або чиїхось слів.<br>His version of events just isn't borne out by the facts.<br>підтверджувати чиїсь слова, підкріплювати (фактами)
+phase something out	phrasal verb. Поступово, поетапно усувати або припиняти використання чогось.<br>The airlines are phasing out any aircraft that is more than 20 years old.<br>поступово виводити з ужитку, згортати поетапно

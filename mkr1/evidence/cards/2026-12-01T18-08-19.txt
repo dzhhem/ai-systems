@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+inadvertently	adverb. Ненавмисно або випадково, без злого умислу.<br><i>He inadvertently deleted the important file.</i><br>ненавмисно, випадково
+conducive	adjective. Сприятливий або такий, що сприяє чомусь.<br><i>A quiet room is conducive to studying.</i><br>сприятливий
+feasible	adjective. Здійсненний або реальний для виконання.<br><i>It is not feasible to finish the project by tomorrow.</i><br>здійсненний, реальний
+hinder	verb. Перешкоджати, заважати чомусь розвиватися або рухатися вперед.<br><i>High taxes hinder economic growth.</i><br>перешкоджати, заважати
+nuance	noun. Нюанс або тонкий відтінок значення, почуття чи кольору.<br><i>She understood every nuance of the poem.</i><br>нюанс, відтінок
+pitfall	noun. Пастка або прихована небезпека, утруднення.<br><i>One common pitfall is underestimating the time required.</i><br>пастка, прихована небезпека
+streamline	verb. Узгоджувати, модернізувати або спрощувати процес задля підвищення ефективності.<br><i>We need to streamline our production process.</i><br>оптимізувати, спростити
+back down	phrasal verb. Відступатися від своїх вимог, визнавати поразку або неправоту.<br><i>Neither side is willing to back down.</i><br>відступатися, здаватися
+rule out	phrasal verb. Виключати або відкидати можливість чогось.<br><i>We cannot rule out the possibility of rain.</i><br>виключати, відкидати
+carry over	phrasal verb. Переносити щось на інший час чи в інший контекст.<br><i>Unused vacation days can carry over to the next year.</i><br>переносити

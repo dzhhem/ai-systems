@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+conditional types	іменник. Типи, які обирають один із двох можливих типів залежно від умови, що перевіряється в типах.<br><i>type IsString&lt;T&gt; = T extends string ? true : false;</i>
+infer	дієслово / ключове слово. Використовується всередині умовних типів для виведення та збереження локальної змінної типу.<br><i>type ReturnTypeOf&lt;T&gt; = T extends (...args: any[]) =&gt; infer R ? R : any;</i>
+mapped types	іменник. Механізм створення нових типів шляхом трансформації властивостей існуючого типу за допомогою циклу mapped.<br><i>type Readonly&lt;T&gt; = { readonly [K in keyof T]: T[K] };</i>
+template literal types	іменник. Типи, що дозволяють створювати нові рядкові літерали шляхом об'єднання рядків у системі типів.<br><i>type EventName&lt;T extends string&gt; = `on${Capitalize&lt;T&gt;}`;</i>
+Awaited&lt;T&gt;	інтерфейс. Універсальний тип, який рекурсивно розгортає обіцянку (Promise) для отримання її результату.<br><i>type Result = Awaited&lt;Promise&lt;Promise&lt;string&gt;&gt;&gt;; // string</i>
+NonNullable&lt;T&gt;	інтерфейс. Універсальний тип, що видаляє з типу значення null та undefined.<br><i>type Clean = NonNullable&lt;string | null | undefined&gt;; // string</i>
+assertion function (asserts x is T)	іменник. Функція, яка перевіряє умову та гарантує TypeScript, що змінна має певний тип, якщо перевірка успішна.<br><i>function assertIsString(val: unknown): asserts val is string { if (typeof val !== 'string') throw new Error(); }</i>
+function overloads	іменник. Можливість оголосити кілька сигнатур однієї функції з різними типами параметрів і результатів.<br><i>function pad(s: string, n: number): string; function pad(s: string, n: string): string;</i>
+declaration merging	іменник. Процес, під час якого TypeScript об'єднує кілька декларацій з однаковим ім'ям в одне визначення.<br><i>interface User { name: string; } interface User { age: number; }</i>
+unique symbol	іменник. Унікальний примітивний тип для створення унікальних ідентифікаторів об'єктів.<br><i>const key: unique symbol = Symbol('key');</i>

@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+Pick&lt;T, K&gt;	type. Допоміжний тип, що створює новий тип шляхом вибору певних властивостей K з наявного типу T.<br><i>type ShortUser = Pick&lt;User, 'id' | 'name'&gt;;</i>
+Omit&lt;T, K&gt;	type. Допоміжний тип, що створює новий тип шляхом видалення певних властивостей K з наявного типу T.<br><i>type UserWithoutPassword = Omit&lt;User, 'password'&gt;;</i>
+ReturnType&lt;T&gt;	type. Допоміжний тип, що отримує тип значення, яке повертає функціональний тип T.<br><i>type Res = ReturnType&lt;typeof getUser&gt;;</i>
+Readonly&lt;T&gt;	type. Допоміжний тип, що робить усі властивості типу T доступними лише для читання.<br><i>type ReadonlyUser = Readonly&lt;User&gt;;</i>
+non-null assertion (!)	operator. Постфіксний знак оклику, який стверджує компілятору, що значення точно не є null або undefined.<br><i>const el = document.getElementById('app')!;</i>
+optional chaining (?.)	operator. Оператор безпечного доступу до властивостей або виклику методів, що повертає undefined, якщо ліва частина є null або undefined.<br><i>const city = user?.address?.city;</i>
+index signature	concept. Синтаксична конструкція для типізації об'єктів із довільною кількістю властивостей певного типу ключів та значень.<br><i>interface Dictionary { [key: string]: string; }</i>
+generic constraint (extends)	concept. Обмеження діапазону допустимих типів для дженеріка за допомогою ключового слова extends.<br><i>function logLength&lt;T extends { length: number }&gt;(arg: T) { return arg.length; }</i>
+tuple type	type. Масив фіксованої довжини, де кожен елемент на певній позиції має заздалегідь визначений тип.<br><i>const point: [number, number] = [10, 20];</i>
+enum vs union type	concept. Enum створює іменовані константи з власнимruntime-значенням, тоді як union type — це лише множина типів під час компіляції без оверхеду в коді.<br><i>type Status = 'active' | 'inactive'; vs enum Status { Active, Inactive }</i>

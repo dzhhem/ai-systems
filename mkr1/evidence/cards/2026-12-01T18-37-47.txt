@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+git add -p	команда. Інтерактивно додає зміни з робочого каталогу до індексу по окремих шматках (hunks).<br><i>git add -p</i>
+git stash -p	команда. Інтерактивно ховає лише окремі частини або шматки змін у робочому каталозі.<br><i>git stash -p</i>
+git rebase --onto	команда. Переносить діапазон комітів на абсолютно нову базову гілку.<br><i>git rebase --onto target_base old_base current_branch</i>
+git commit --fixup	команда. Створює коміт із фіксацією, який автоматично позначається для виправлення іншого конкретного коміту.<br><i>git commit --fixup &lt;commit_hash&gt;</i>
+git rebase --autosquash	команда. Автоматично застосовує та впорядковує коміти з мітками fixup і squash під час перебазування.<br><i>git rebase -i --autosquash origin/main</i>
+git bisect run	команда. Автоматично виконує задану скрипт-команду для кожного кроку двійкового пошуку регресії.<br><i>git bisect run npm test</i>
+git log -S	команда. Шукає в історії комітів ті, які додають або видаляють певну текстову строку.<br><i>git log -S "search_term"</i>
+git rerere	команда. Запам'ятовує те, як ви вирішили конфлікт злиття, щоб застосувати це рішення в майбутньому.<br><i>git rerere</i>
+git sparse-checkout	команда. Дозволяє налаштувати часткове завантаження файлів і папок у великому репозиторії.<br><i>git sparse-checkout set /src/</i>
+git notes	команда. Додає до комітів додаткові нотатки або коментарі, не змінюючи самі коміти.<br><i>git notes add -m "Reviewed by team"</i>

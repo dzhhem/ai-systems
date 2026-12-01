@@ -1,0 +1,8 @@
+date,topic,language,terms,model,seconds,tokens
+"2026-12-01T17:20:02.764Z","English vocabulary","Ukrainian","10","gemini-flash-lite-latest","4.0","1037"
+"2026-12-01T18:08:19.585Z","English vocabulary","Ukrainian","10","gemini-flash-lite-latest","2.0","918"
+"2026-12-01T18:18:38.938Z","Git commands","Ukrainian","10","gemini-flash-lite-latest","2.3","1150"
+"2026-12-01T18:37:47.594Z","Git commands","Ukrainian","10","gemini-flash-lite-latest","2.5","1123"
+"2026-12-01T18:53:00.917Z","TypeScript","Ukrainian","10","gemini-flash-lite-latest","2.8","1218"
+"2026-12-01T19:27:59.719Z","TypeScript","Ukrainian","10","gemini-flash-lite-latest","2.4","1095"
+"2026-12-01T21:53:55.826Z","AI systems: LLM, RAG and fine-tuning","Ukrainian","5","gemini-flash-lite-latest","2.2","955"

@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+git switch -c	команда. Створює нову гілку та одразу переключається на неї.<br><i>git switch -c feature/login</i>
+git restore --staged	команда. Скасовує індексацію (staged) файлів, повертаючи їх у стан неіндексованих змін.<br><i>git restore --staged index.html</i>
+git log --oneline --graph	команда. Виводить компактну історію комітів у вигляді текстового графа гілок.<br><i>git log --oneline --graph --all</i>
+git diff --staged	команда. Показує різницю між проіндексованими змінами та останнім комітом.<br><i>git diff --staged</i>
+git fetch --prune	команда. Завантажує зміни з віддаленого репозиторію та видаляє локальні посилання на гілки, які вже були видалені на сервері.<br><i>git fetch --prune origin</i>
+git push --force-with-lease	команда. Безпечно перезаписує історію на віддаленому сервері, відхиляючи оновлення, якщо хтось інший вже встиг за комітити в цю гілку.<br><i>git push --force-with-lease origin main</i>
+git tag -a	команда. Створює анотований тег із повідомленням та метаданими автора.<br><i>git tag -a v1.0.0 -m "Release version 1.0.0"</i>
+git clean -fd	команда. Видаляє невідстежувані файли (-f) та директорії (-d) з робочого каталогу.<br><i>git clean -fd</i>
+git shortlog -sn	команда. Виводить список розробників, відсортований за кількістю їхніх комітів у спадному порядку.<br><i>git shortlog -sn</i>
+git merge --squash	команда. Об'єднує всі зміни з вказаної гілки в один коміт у поточній гілці без створення коміту злиття.<br><i>git merge --squash feature/experimental</i>

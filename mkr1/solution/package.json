@@ -1,0 +1,22 @@
+{
+  "name": "mkr1-cards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CLI that turns a list of new terms into Anki flashcards with definitions and examples.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "cards": "node --env-file-if-exists=.env src/cli.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "2.22.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "6.0.3"
+  }
+}
