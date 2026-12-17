@@ -1,0 +1,9 @@
+--- a/src/utils.js
++++ b/src/utils.js
+@@ -10,3 +10,7 @@ export function sum(a, b) {
+   return a + b;
+ }
++
++export function formatPrice(value) {
++  return value.toFixed(2) + " UAH";
++}

@@ -1,0 +1,6 @@
+--- a/src/old-logger.js
++++ /dev/null
+@@ -1,5 +0,0 @@
+-export function log(msg) {
+-  console.log("[LOG]", msg);
+-}

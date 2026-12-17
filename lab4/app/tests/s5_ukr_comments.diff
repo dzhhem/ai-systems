@@ -1,0 +1,10 @@
+--- a/src/timer.js
++++ b/src/timer.js
+@@ -1,4 +1,5 @@
+ export function startTimer(ms, cb) {
+-  // запускаємо таймер
+-  setTimeout(cb, ms);
++  // запускаємо таймер і повертаємо id, щоб його можна було скасувати
++  const id = setTimeout(cb, ms);
++  return id;
+ }
